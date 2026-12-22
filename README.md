@@ -66,11 +66,6 @@ This repository contains the end-to-end SEO research, site architecture, content
 
 ---
 
-## Team (`SE071` — Bennett University, SCSET)
+## Author
 
-| Name | Enrolment No. | Role |
-|---|---|---|
-| Aditya Raj | `E23CSEU0907` | Team Leader |
-| Aman Raj | `E23CSEU0928` | Member |
-| Raaghav Sharma | `E23CSEU0914` | Member |
-| Harsh Vardhan Singh | `E23CSEU0916` | Member |
+- **Aditya Raj** (`E23CSEU0907`) — Bennett University, SCSET (`Team ID: SE071`)
