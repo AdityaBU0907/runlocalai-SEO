@@ -1,0 +1,29 @@
+=== robots.txt ===
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Sitemap: https://runlocalai.tech/sitemap_index.xml
+
+=== Canonical Redirect (www -> apex) ===
+HTTP/2 301 
+server: nginx/1.24.0 (Ubuntu)
+date: Wed, 25 Nov 2026 18:38:46 GMT
+content-type: text/html
+content-length: 178
+location: https://runlocalai.tech/
+
+=== Canonical Apex Response Headers ===
+HTTP/2 200 
+server: nginx
+date: Wed, 25 Nov 2026 18:38:46 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding
+vary: Accept-Encoding, Cookie
+cache-control: max-age=3, must-revalidate
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: geolocation=(), microphone=(), camera=()
+content-encoding: gzip
+

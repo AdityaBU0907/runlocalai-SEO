@@ -1,0 +1,5 @@
+=== SSL Certificate Verification (runlocalai.tech:443) ===
+notBefore=Oct 15 17:06:07 2026 GMT
+notAfter=Jan 13 17:06:06 2027 GMT
+subject=CN=runlocalai.tech
+issuer=C=US, O=Let's Encrypt, CN=YE2

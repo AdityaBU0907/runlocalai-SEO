@@ -1,0 +1,25 @@
+# RunLocalAI
+
+> Hardware-first guides for running open-source large language models (LLMs) locally on ordinary 4 GB–16 GB RAM, CPU-only, and budget laptops.
+
+## Core Guides
+- [How to Run an LLM Locally on Your Laptop (2026 Guide)](https://runlocalai.tech/run-llm-locally/): Complete 5-step setup guide using Ollama, Q4_K_M GGUF weights, `ollama ps` checks, and Python localhost APIs.
+- [What Is Local AI? Local AI vs Cloud AI](https://runlocalai.tech/what-is-local-ai/): Core differences in privacy, cost, offline capability, and hybrid workflows.
+- [Ollama vs LM Studio](https://runlocalai.tech/ollama-vs-lm-studio/): Comparing CLI/API automation against desktop GUI GGUF browsing.
+
+## Hardware-Tier Guides
+- [Best Local LLMs for 8GB RAM Laptops](https://runlocalai.tech/best-local-llm-8gb-ram/): Realistic 1.5B–4B Q4_K_M picks leaving room for OS and browser overhead.
+- [Best Local LLMs for 16GB RAM Laptops](https://runlocalai.tech/best-local-llm-16gb-ram/): 7B–14B models and split IDE setups for 16 GB RAM and Apple Silicon unified memory.
+- [How to Run an LLM on CPU Only](https://runlocalai.tech/run-llm-on-cpu-only/): Setup and thread tuning without a discrete GPU.
+- [LLM RAM & VRAM Requirements](https://runlocalai.tech/llm-ram-requirements/): Exact formula covering model weights, KV cache, and runtime overhead.
+
+## Models, Quantization & Troubleshooting
+- [Best Open-Weight Local LLMs Ranked by Tier](https://runlocalai.tech/best-local-llm/): Tier-by-tier model picks for 8 GB, 16 GB, and 24+ GB setups.
+- [Best Local LLMs for Coding](https://runlocalai.tech/best-local-llm-for-coding/): Qwen2.5-Coder models and VS Code Continue/Cline split autocomplete configuration.
+- [GGUF Quantization Explained](https://runlocalai.tech/gguf-quantization-explained/): Q4_K_M vs Q5_K_M trade-offs in memory footprint, speed, and quality.
+- [Ollama Out of Memory Fix](https://runlocalai.tech/ollama-out-of-memory-fix/): Capping `num_ctx`, unloading idle models (`keep_alive: 0`), and reducing quant precision.
+- [Ollama Not Using GPU Fix](https://runlocalai.tech/ollama-not-using-gpu/): Diagnosing `100% CPU` fallback on Windows hybrid graphics, Linux drivers, and Docker `--gpus=all`.
+
+## Site Information
+- [About RunLocalAI](https://runlocalai.tech/about/)
+- [XML Sitemap](https://runlocalai.tech/sitemap_index.xml)

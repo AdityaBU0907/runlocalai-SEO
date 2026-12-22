@@ -1,0 +1,15 @@
+# Credentials and secrets (NEVER commit)
+.credentials-DO-NOT-SUBMIT.txt
+.env
+.env.*
+*.pem
+*.key
+
+# Duplicate report copy (keep CSET489_M2_SE071.docx)
+07-Reports/CSET489_M2_FILL_THIS.docx
+
+# Temporary / OS / Python / Word lock files
+__pycache__/
+*.pyc
+.DS_Store
+~$*

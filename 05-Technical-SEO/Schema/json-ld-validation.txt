@@ -1,0 +1,324 @@
+=== https://runlocalai.tech/ ===
+Block 1: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://runlocalai.tech/",
+      "url": "https://runlocalai.tech/",
+      "name": "RunLocalAI: Local LLM Guides for Low-RAM Laptops",
+      "isPartOf": {
+        "@id": "https://runlocalai.tech/#website"
+      },
+      "about": {
+        "@id": "https://runlocalai.tech/#organization"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://runlocalai.tech/#primaryimage"
+      },
+      "image": {
+        "@id": "https://runlocalai.tech/#primaryimage"
+      },
+      "thumbnailUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "datePublished": "2026-11-25T18:16:29+00:00",
+      "dateModified": "2026-11-25T19:30:32+00:00",
+      "description": "Run open-source local LLMs on 8GB RAM and CPU-only laptops. Step-by-step Ollama guides, GGUF quantization charts, and troubleshooting fixes.",
+      "breadcrumb": {
+        "@id": "https://runlocalai.tech/#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+        {
+          "@type": "ReadAction",
+          "target": [
+            "https://runlocalai.tech/"
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://runlocalai.tech/#primaryimage",
+      "url": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "contentUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "width": 1200,
+      "height": 630,
+      "caption": "Four-step workflow diagram showing RAM check, Ollama install, Q4_K_M pull, and local chat API"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://runlocalai.tech/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://runlocalai.tech/#website",
+      "url": "https://runlocalai.tech/",
+      "name": "RunLocalAI",
+      "description": "Run AI Models Locally on Your Laptop",
+      "publisher": {
+        "@id": "https://runlocalai.tech/#organization"
+      },
+      "potentialAction": [
+        {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://runlocalai.tech/?s={search_term_string}"
+          },
+          "query-input": {
+            "@type": "PropertyValueSpecification",
+            "valueRequired": true,
+            "valueName": "search_term_string"
+          }
+        }
+      ],
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://runlocalai.tech/#organization",
+      "name": "RunLocalAI",
+      "url": "https://runlocalai.tech/",
+      "logo": {
+        "@type": "ImageObject",
+        "inLanguage": "en-US",
+        "@id": "https://runlocalai.tech/#/schema/logo/image/",
+        "url": "https://runlocalai.tech/wp-content/uploads/2026/11/runlocalai-logo.webp",
+        "contentUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/runlocalai-logo.webp",
+        "width": 512,
+        "height": 512,
+        "caption": "RunLocalAI"
+      },
+      "image": {
+        "@id": "https://runlocalai.tech/#/schema/logo/image/"
+      }
+    }
+  ]
+}
+Block 2: {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can an 8 GB RAM laptop really run a local LLM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. When you subtract 2.5\u20133 GB for Windows or Linux, you still have roughly 4.5 GB of usable headroom\u2014enough for 3B\u20134B Q4_K_M models such as Llama 3.2 3B, Qwen 2.5 3B, or Phi-4-mini without crashing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an NVIDIA RTX GPU to use Ollama or LM Studio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Both Ollama and LM Studio run on llama.cpp, which supports CPU-only inference using your system RAM as well as NVIDIA CUDA, AMD ROCm, and Apple Silicon unified memory."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What makes RunLocalAI different from GPU hardware sites?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rather than reviewing expensive workstation GPUs, we focus on low-RAM student laptops, CPU inference, transparent KV-cache formulas, and reproducible troubleshooting commands. Read more on our About RunLocalAI page."
+      }
+    }
+  ]
+}
+=== https://runlocalai.tech/run-llm-locally/ ===
+Block 1: {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://runlocalai.tech/run-llm-locally/#article",
+      "isPartOf": {
+        "@id": "https://runlocalai.tech/run-llm-locally/"
+      },
+      "author": {
+        "name": "runlocalaiadmin",
+        "@id": "https://runlocalai.tech/#/schema/person/dc2ae48c66b3c1d803c05a130130aee4"
+      },
+      "headline": "How to Run an LLM Locally on Your Laptop (2026 Step-by-Step Guide)",
+      "datePublished": "2026-11-25T18:16:29+00:00",
+      "dateModified": "2026-11-25T19:30:33+00:00",
+      "mainEntityOfPage": {
+        "@id": "https://runlocalai.tech/run-llm-locally/"
+      },
+      "wordCount": 1105,
+      "publisher": {
+        "@id": "https://runlocalai.tech/#organization"
+      },
+      "image": {
+        "@id": "https://runlocalai.tech/run-llm-locally/#primaryimage"
+      },
+      "thumbnailUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "articleSection": [
+        "Setup &amp; Concepts"
+      ],
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://runlocalai.tech/run-llm-locally/",
+      "url": "https://runlocalai.tech/run-llm-locally/",
+      "name": "How to Run an LLM Locally on Your Laptop | RunLocalAI",
+      "isPartOf": {
+        "@id": "https://runlocalai.tech/#website"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://runlocalai.tech/run-llm-locally/#primaryimage"
+      },
+      "image": {
+        "@id": "https://runlocalai.tech/run-llm-locally/#primaryimage"
+      },
+      "thumbnailUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "datePublished": "2026-11-25T18:16:29+00:00",
+      "dateModified": "2026-11-25T19:30:33+00:00",
+      "description": "Learn how to run an LLM locally on Windows, macOS, or Linux in 5 simple steps using Ollama, GGUF models, and localhost APIs\u2014even on 8GB RAM.",
+      "breadcrumb": {
+        "@id": "https://runlocalai.tech/run-llm-locally/#breadcrumb"
+      },
+      "inLanguage": "en-US",
+      "potentialAction": [
+        {
+          "@type": "ReadAction",
+          "target": [
+            "https://runlocalai.tech/run-llm-locally/"
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "inLanguage": "en-US",
+      "@id": "https://runlocalai.tech/run-llm-locally/#primaryimage",
+      "url": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "contentUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/run-llm-locally-workflow.webp",
+      "width": 1200,
+      "height": 630,
+      "caption": "Four-step workflow diagram showing RAM check, Ollama install, Q4_K_M pull, and local chat API"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://runlocalai.tech/run-llm-locally/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://runlocalai.tech/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "All Local AI Guides",
+          "item": "https://runlocalai.tech/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Run an LLM Locally on Your Laptop (2026 Step-by-Step Guide)"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://runlocalai.tech/#website",
+      "url": "https://runlocalai.tech/",
+      "name": "RunLocalAI",
+      "description": "Run AI Models Locally on Your Laptop",
+      "publisher": {
+        "@id": "https://runlocalai.tech/#organization"
+      },
+      "potentialAction": [
+        {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://runlocalai.tech/?s={search_term_string}"
+          },
+          "query-input": {
+            "@type": "PropertyValueSpecification",
+            "valueRequired": true,
+            "valueName": "search_term_string"
+          }
+        }
+      ],
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://runlocalai.tech/#organization",
+      "name": "RunLocalAI",
+      "url": "https://runlocalai.tech/",
+      "logo": {
+        "@type": "ImageObject",
+        "inLanguage": "en-US",
+        "@id": "https://runlocalai.tech/#/schema/logo/image/",
+        "url": "https://runlocalai.tech/wp-content/uploads/2026/11/runlocalai-logo.webp",
+        "contentUrl": "https://runlocalai.tech/wp-content/uploads/2026/11/runlocalai-logo.webp",
+        "width": 512,
+        "height": 512,
+        "caption": "RunLocalAI"
+      },
+      "image": {
+        "@id": "https://runlocalai.tech/#/schema/logo/image/"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://runlocalai.tech/#/schema/person/dc2ae48c66b3c1d803c05a130130aee4",
+      "name": "runlocalaiadmin",
+      "image": {
+        "@type": "ImageObject",
+        "inLanguage": "en-US",
+        "@id": "https://secure.gravatar.com/avatar/c8637defda42578975ed5f909adacbd2a3a9afb45190cf9f347837df4fcd130b?s=96&d=mm&r=g",
+        "url": "https://secure.gravatar.com/avatar/c8637defda42578975ed5f909adacbd2a3a9afb45190cf9f347837df4fcd130b?s=96&d=mm&r=g",
+        "contentUrl": "https://secure.gravatar.com/avatar/c8637defda42578975ed5f909adacbd2a3a9afb45190cf9f347837df4fcd130b?s=96&d=mm&r=g",
+        "caption": "runlocalaiadmin"
+      },
+      "sameAs": [
+        "https://runlocalai.tech"
+      ]
+    }
+  ]
+}
+Block 2: {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I run an LLM locally without a GPU?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Ollama and LM Studio run quantized 1.5B\u20134B GGUF models directly on your CPU using system RAM. Generation is slower than a dedicated GPU, but perfectly usable for study notes, drafting, and small coding questions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much RAM do I really need to run a local LLM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With 8 GB of total system RAM, target 1.5B to 4B parameter models at 4-bit quantization. With 16 GB RAM, you can smoothly run 7B to 14B models. Learn the exact formula in our LLM RAM requirements breakdown."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is running an LLM locally completely free and private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Once the open-weight model file is downloaded, inference happens locally on your machine with zero per-token costs and no internet connection required. Compare trade-offs in our What Is Local AI? explainer."
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+=== DNS A / CNAME / NS / WHOIS (runlocalai.tech) ===
+172.198.137.130
+runlocalai.tech.
+ns1bqx.name.com.
+ns3dty.name.com.
+ns4bty.name.com.
+ns2dky.name.com.
+Domain Name: runlocalai.tech
+Creation Date: 2026-10-14T15:16:17.475Z
+Registry Expiry Date: 2027-10-14T15:16:17.475Z
+Registrar: Name.com, Inc.
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: ns1bqx.name.com
+Name Server: ns2dky.name.com
+Name Server: ns3dty.name.com
+Name Server: ns4bty.name.com
